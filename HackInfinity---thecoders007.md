@@ -15,7 +15,11 @@ It will also help the farmers to choose a crop for a particular year. He can com
 
 
 # Screen Shots
-
+![](https://github.com/ikbalsingh/HackInfinity/blob/master/1.png)
+![](https://github.com/ikbalsingh/HackInfinity/blob/master/2.png)
+![](https://github.com/ikbalsingh/HackInfinity/blob/master/3.png)
+![](https://github.com/ikbalsingh/HackInfinity/blob/master/4.png)
+![](https://github.com/ikbalsingh/HackInfinity/blob/master/Screenshot%20from%202017-11-12%2016-47-06.png)
 
 
 
