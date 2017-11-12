@@ -14,6 +14,11 @@ Firstly of all, the primary motive is to create a strong network of the cultivat
 It will also help the farmers to choose a crop for a particular year. He can compare between the estimated yield he can get based on some environmental conditions. He will also would be in a better position to identify and create a early prevention of the affected crops.
 
 
+# Screen Shots
+
+
+
+
 # Team Description
 
 A bunch of passionate and intermediary skilled data scientists and full stack developers, from DJ Sanghvi College Of Engineering, Mumbai.
